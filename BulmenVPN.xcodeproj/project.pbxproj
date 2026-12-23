@@ -7,7 +7,9 @@
   A00000000000000000000001 = { isa = PBXBuildFile; fileRef = A00000000000000000000011; };
   A00000000000000000000002 = { isa = PBXBuildFile; fileRef = A00000000000000000000012; };
   A00000000000000000000003 = { isa = PBXBuildFile; fileRef = A00000000000000000000013; };
-  A00000000000000000000004 = { isa = PBXBuildFile; fileRef = A00000000000000000000014; };\n  A00000000000000000000005 = { isa = PBXBuildFile; fileRef = A00000000000000000000015; };\n  A00000000000000000000006 = { isa = PBXBuildFile; fileRef = A00000000000000000000016; };
+  A00000000000000000000004 = { isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+  A00000000000000000000005 = { isa = PBXBuildFile; fileRef = A00000000000000000000015; };
+  A00000000000000000000006 = { isa = PBXBuildFile; fileRef = A00000000000000000000016; };
   A00000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/App/BulmenVPNApp.swift; sourceTree = SOURCE_ROOT; };
   A00000000000000000000012 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/App/RootView.swift; sourceTree = SOURCE_ROOT; };
   A00000000000000000000013 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/Features/Home/HomeView.swift; sourceTree = SOURCE_ROOT; };
