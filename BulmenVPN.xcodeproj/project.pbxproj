@@ -1,0 +1,32 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  A00000000000000000000001 = { isa = PBXBuildFile; fileRef = A00000000000000000000011; };
+  A00000000000000000000002 = { isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+  A00000000000000000000003 = { isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+  A00000000000000000000004 = { isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+  A00000000000000000000011 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/App/BulmenVPNApp.swift; sourceTree = SOURCE_ROOT; };
+  A00000000000000000000012 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/App/RootView.swift; sourceTree = SOURCE_ROOT; };
+  A00000000000000000000013 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/Features/Home/HomeView.swift; sourceTree = SOURCE_ROOT; };
+  A00000000000000000000014 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/Features/Servers/ServersView.swift; sourceTree = SOURCE_ROOT; };
+  A00000000000000000000015 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/Features/Profile/ProfileView.swift; sourceTree = SOURCE_ROOT; };
+  A00000000000000000000016 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulmenVPN/Features/AI/LocalAIView.swift; sourceTree = SOURCE_ROOT; };
+  A00000000000000000000020 = { isa = PBXGroup; children = (A00000000000000000000011,A00000000000000000000012,A00000000000000000000013,A00000000000000000000014,A00000000000000000000015,A00000000000000000000016,); sourceTree = "<group>"; };
+  A00000000000000000000030 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001,A00000000000000000000002,A00000000000000000000003,A00000000000000000000004,); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000040 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000050 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  A00000000000000000000060 = { isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000070; buildPhases = (A00000000000000000000030,A00000000000000000000040,A00000000000000000000050,); buildRules = (); dependencies = (); name = BulmenVPN; productName = BulmenVPN; productReference = A00000000000000000000061; productType = "com.apple.product-type.application"; };
+  A00000000000000000000061 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BulmenVPN.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  A00000000000000000000062 = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = { A00000000000000000000060 = { CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = A00000000000000000000071; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = A00000000000000000000020; productRefGroup = A00000000000000000000020; projectDirPath = ""; projectRoot = ""; targets = (A00000000000000000000060,); };
+  A00000000000000000000070 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000080,A00000000000000000000081,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A00000000000000000000071 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000082,A00000000000000000000083,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A00000000000000000000080 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.bulmen.vpn.ios; PRODUCT_NAME = BulmenVPN; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 16.0; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Bulmen VPN"; INFOPLIST_KEY_UIUserInterfaceStyle = Dark; }; name = Debug; };
+  A00000000000000000000081 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.bulmen.vpn.ios; PRODUCT_NAME = BulmenVPN; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 16.0; TARGETED_DEVICE_FAMILY = "1,2"; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Bulmen VPN"; INFOPLIST_KEY_UIUserInterfaceStyle = Dark; }; name = Release; };
+  A00000000000000000000082 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; }; name = Debug; };
+  A00000000000000000000083 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; }; name = Release; };
+ };
+ rootObject = A00000000000000000000062;
+}
