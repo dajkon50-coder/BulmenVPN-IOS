@@ -1,0 +1,35 @@
+name: Build Bulmen VPN iOS
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Build unsigned iOS app
+        run: |
+          set -euo pipefail
+          xcodebuild -project BulmenVPN.xcodeproj -scheme BulmenVPN -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+          APP_PATH="build/Build/Products/Release-iphoneos/BulmenVPN.app"
+          test -d "$APP_PATH"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          ditto -c -k --sequesterRsrc --keepParent Payload BulmenVPN-unsigned.ipa
+      - name: Upload unsigned IPA package
+        uses: actions/upload-artifact@v4
+        with:
+          name: BulmenVPN-iOS-unsigned
+          path: BulmenVPN-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14
